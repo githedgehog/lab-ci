@@ -46,7 +46,8 @@ jobs:
             matrix.upgradefrom == '' || contains(github.event.pull_request.labels.*.name, 'ci:-upgrade')
           )
         }}
-      fabricatorref: master
+      fabricatorref: dev/pau/rt-attach-name-length
+      releasetest_regex: "HostBGP Multihoming"
       fabricmode: spine-leaf
       mesh: ${{ matrix.mesh }}
       gateway: ${{ matrix.gateway }}
